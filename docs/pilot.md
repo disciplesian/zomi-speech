@@ -41,6 +41,25 @@ locally. The general studio’s direct submission permission covers training.
 > assigned link and explain the evaluation permission and private delivery
 > before we start. You can listen again, re-record a clip, or choose to stop.
 
+### Record the evaluation permission
+
+Before the speaker delivers a clip, explain that project reviewers will listen
+to the recording, check the transcript, and use it to measure recognition
+accuracy. Record the speaker’s answer in the private roster. Keep the decision
+with the slot, date, and coordinator identifier so the review team can trace
+the permission without putting the speaker’s identity in the dataset.
+
+> I’m 18 or older. I agree that Zomi Research Institute may store and review
+> the recordings I give for this pilot and use them privately to evaluate
+> Zomi speech recognition. I can ask the coordinator to remove my recordings
+> using my assigned slot. Training, public sharing, and voice synthesis each
+> require separate permission.
+
+Confirm that speakers know where to find their saved file and how to reach
+the coordinator. On iPhone or iPad, check Downloads in the Files app if the
+browser does not show the saved file. Before sending back all five clips,
+open the first saved file and confirm playback.
+
 ## Collect and review
 
 1. Assign each slot to one consenting speaker. Ask for a mix of speakers and devices. Keep the roster and consent records in a private location. Check that each pilot speaker is excluded from training and development data.
