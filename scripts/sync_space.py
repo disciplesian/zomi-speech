@@ -80,8 +80,12 @@ def upload_guide(staging: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--stage", type=Path, help="Write a local release without credentials")
-    mode.add_argument("--upload-stage", type=Path, help="Upload an existing staged release")
+    mode.add_argument(
+        "--stage", type=Path, help="Write a local release without credentials"
+    )
+    mode.add_argument(
+        "--upload-stage", type=Path, help="Upload an existing staged release"
+    )
     args = parser.parse_args()
     try:
         if args.stage:
