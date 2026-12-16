@@ -171,8 +171,8 @@ def prepare(selection: Path, originals: Path, output: Path) -> None:
         (packet / "recordings").mkdir()
         for name in TEMPLATE_FILES:
             shutil.copyfile(template / name, packet / name)
-        manifest = []
-        log = []
+        manifest: list[tuple[str, ...]] = []
+        log: list[tuple[str, ...]] = []
         converted = set()
         for clip, slot in CLIPS.items():
             row = selected[clip]
